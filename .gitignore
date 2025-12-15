@@ -1,36 +1,91 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
-/node_modules
+# -----------------------------------------------------------------------------
+# DEPENDENCIES
+# -----------------------------------------------------------------------------
+
+# Node modules
+/node_modules/
+
+# Yarn Plug'n'Play
 /.pnp
-.pnp.js
+/.pnp.js
 
-# testing
-/coverage
+# pnpm store directory (if using pnpm)
+/.pnpm-store
 
-# next.js
+# -----------------------------------------------------------------------------
+# BUILD AND NEXT.JS ARTIFACTS
+# -----------------------------------------------------------------------------
+
+# Next.js build output directory
+# This holds the development server artifacts and the production build
 /.next/
+
+# Next.js static export directory (if using 'next export')
 /out/
 
-# production
+# General build/compilation output
 /build
+/dist
+# -----------------------------------------------------------------------------
+# TESTING, LOGS, AND CACHE
+# -----------------------------------------------------------------------------
 
-# misc
-.DS_Store
-*.pem
+# Coverage reports
+/coverage
 
-# debug
+# Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+lerna-debug.log*
 
-# local env files
+# Other cache/lock files
+.npm
+.eslintcache
+.stylelintcache
+
+# -----------------------------------------------------------------------------
+# ENVIRONMENT AND CONFIGURATION
+# -----------------------------------------------------------------------------
+
+# Local environment files (contains secrets/API keys)
 .env*.local
 .env
+# Optional: if you commit an example file like .env.example, keep it, but ignore the actual .env
+!.env.example
 
-# vercel
+# Vercel deployment files
 .vercel
 
-# typescript
+# -----------------------------------------------------------------------------
+# TYPESCRIPT
+# -----------------------------------------------------------------------------
+
+# TypeScript build info file
 *.tsbuildinfo
-next-env.d.ts
+
+# Next.js auto-generated TypeScript definition file
+# (It's often useful to keep 'next-env.d.ts' in source control if it doesn't change frequently,
+# but if you prefer to ignore it because it's generated:
+# next-env.d.ts
+
+# -----------------------------------------------------------------------------
+# MISCELLANEOUS OPERATING SYSTEM FILES
+# -----------------------------------------------------------------------------
+
+# macOS
+.DS_Store
+
+# Certificates and keys
+*.pem
+
+# Windows
+Thumbs.db
+
+# VS Code directory (optional, only if you don't want to share workspace settings)
+.vscode/
+
+# Editor/IDE swap files (e.g., Vim)
+*~
